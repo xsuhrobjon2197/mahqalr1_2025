@@ -1,0 +1,8 @@
+print(math.sqrt(144))
+print(math.sqrt(255))
+print(math.sqrt(169))
+print(math.sqrt(81))
+print(math.sqrt(400))
+print(math.sqrt(121))
+print(math.sqrt(49))
+print(math.sqrt(625))
